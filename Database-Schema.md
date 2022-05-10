@@ -1,1 +1,2 @@
-![amazin-app-schema](https://user-images.githubusercontent.com/94506606/167656880-eef5fe66-c629-4287-9fa4-49e076d4a62d.png)
+![amazin-app-schema](https://user-images.githubusercontent.com/94506606/167661036-b9c94137-c96b-4852-aa44-2c6fcf85fc27.png)
+
