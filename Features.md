@@ -4,6 +4,12 @@
  - Logged in users should be able to update their review on a product
  - Logged in users should be able to delete their review on a product
 
+### `Orders`
+ - Upon checkout, a logged in user should be able to see the order just created.
+ - Logged in users should be able to view their orders.
+ - Logged in users should be able to update delivery instructions on orders that have not been delivered yet.
+ - Logged in users should be able to delete order archives.
+
 ### `Shopping Cart`
  - Users should be able to add products to their shopping cart
  - Users should be able to update the quantity of a product in their shopping cart
